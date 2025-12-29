@@ -12,10 +12,10 @@ patches:
 images:
 - name: PROJECT/IMAGE
   newName: europe-north1-docker.pkg.dev/useful-device-482607-p0/dwk-repository/the-project
-  newTag: 75744ae0455f60134df7786819ea09c935f8c35d
+  newTag: 175652aab45229843495e170c2bd26200776272d
 - name: broadcaster:prod
   newName: europe-north1-docker.pkg.dev/useful-device-482607-p0/dwk-repository/broadcaster
-  newTag: 75744ae0455f60134df7786819ea09c935f8c35d
+  newTag: 175652aab45229843495e170c2bd26200776272d
 - name: todo-backend:prod
   newName: europe-north1-docker.pkg.dev/useful-device-482607-p0/dwk-repository/todo-backend
-  newTag: 75744ae0455f60134df7786819ea09c935f8c35d
+  newTag: 175652aab45229843495e170c2bd26200776272d
